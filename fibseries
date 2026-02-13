@@ -1,0 +1,11 @@
+n = 10
+fib1 = 0
+fib2 = 1
+next = fib2
+count  = 1
+while count<=n:
+ print(next,end=" ")
+count +=1
+fib1 , fib2 = fib2 , next
+next = fib1 + fib2
+print()
